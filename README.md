@@ -1,6 +1,6 @@
 # paper-deep-read
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > 按「逆着作者动机拆论文」的三层分析法精读学术论文，输出可追溯的证据链与边界判断，并可一键生成含思维导图、论文原图引用的 Word 精读报告。
 
@@ -190,6 +190,6 @@ paper-deep-read/
 
 ## 许可
 
-本项目采用 [MITNC-1.1 License](LICENSE)（源代码可用，非 OSI 开源许可）。
+本项目采用 [MITNC-1.0 License](LICENSE)（源代码可用，非 OSI 开源许可）。
 
 Copyright (c) 2026 paper-deep-read contributors
